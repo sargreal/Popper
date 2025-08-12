@@ -14,6 +14,14 @@ If you have any questions about Popper, ask us on [Discord](https://discord.gg/R
 #### Installation
 Install Popper with the command ```pip install git+https://github.com/logic-and-learning-lab/Popper@main```
 
+**with Docker:**
+
+```bash
+docker build -t popper-ilp .
+# Mount the current directory to /app in the container and add the relevant directory for inference at the end
+docker run --rm -v $(pwd)/examples:/app popper-ilp /app/examples/zendo1
+```
+
 #### Command line usage
 Run Popper with the command `python popper.py <input dir>`. For instance, `python popper.py examples/zendo1` produces:
 ```prolog
